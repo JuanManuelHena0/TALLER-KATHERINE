@@ -1,0 +1,99 @@
+:root {
+    --azul-claro:  #87CEEB;
+    --azul-pastel: #ADD8E6;
+    --azul-oscuro: #001F3F;
+    --amarillo-sol: #FFD700;
+    --gris-suave: #D3D3D3;
+    --gris-texto: #555;
+    --blanco: #ffffff;
+}
+body {
+    margin: 0;
+    background-color: var(--gris-suave);
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(fondo.png);
+}
+h1 {
+    text-align: center;
+    
+}
+h2{
+    text-align: center;
+    font-size: 30px;
+}
+hr {
+    border: none;
+    height: 6px;
+    width: 100%;
+    background: linear-gradient(to right, var(--azul-claro), var(--azul-pastel), var(--amarillo-sol));
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+/* ----------------------------- */
+/*             MENU              */
+/* ----------------------------- */
+.menu {
+    background-color: var(--azul-pastel);
+    padding: 15px 0px;
+}
+
+.menu ol {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 80px;
+    margin: 0;
+}
+
+.menu a {
+    color: var(--blanco);
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+
+}
+
+.menu a:hover {
+    color: var(--amarillo-sol);
+    border-bottom: 2px solid var(--amarillo-sol);
+}
+
+/* ----------------------------- */
+/*      CARRUSEL + ESTILO        */
+/* ----------------------------- */
+.carrusel-pequeno {
+    width: 70%;
+    margin: 30px auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.25);
+}
+
+/* Sombras a las imágenes */
+.carousel-item img {
+    border-radius: 20px;
+}
+
+/* Flechas decoradas */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 50%;
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+    background-color: var(--azul-oscuro);
+}
+.card-img-top {
+    height: 180px;     /* Ajusta la altura de todas las imágenes */ 
+    object-fit: cover; /* Recorta la imagen sin deformarla */
+}
+.card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
